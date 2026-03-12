@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\services\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\services\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\dtos\\request\\criarpedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\dtos\\request\\criarpedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\dtos\\request\\itempedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\dtos\\request\\itempedidorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\dtos\\response\\pedidoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\dtos\\response\\pedidoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\dtos\\response\\itempedidoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\dtos\\response\\itempedidoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\exceptions\\pedidonotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\exceptions\\pedidonotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|c:\\users\\isaac de medeiros\\desktop\\workspace\\csharp\\projetos\\servicopedidos\\servicopedidos\\repository\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69457EAE-BE88-4F81-808C-D2EE57E29513}|ServicoPedidos\\ServicoPedidos.csproj|solutionrelative:servicopedidos\\repository\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Program.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Program.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Program.cs",
+              "RelativeToolTip": "ServicoPedidos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:45:37.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Services\\PedidoService.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Services\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Services\\PedidoService.cs",
+              "RelativeToolTip": "ServicoPedidos\\Services\\PedidoService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwDMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:39:46.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "ServicoPedidos\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:30:16.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Services\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Services\\IPedidoService.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Services\\IPedidoService.cs",
+              "RelativeToolTip": "ServicoPedidos\\Services\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:27:37.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "ServicoPedidos\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:27:01.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidoNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Exceptions\\PedidoNotFoundException.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Exceptions\\PedidoNotFoundException.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Exceptions\\PedidoNotFoundException.cs",
+              "RelativeToolTip": "ServicoPedidos\\Exceptions\\PedidoNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:18:42.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PedidoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Repository\\PedidoRepository.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Repository\\PedidoRepository.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Repository\\PedidoRepository.cs",
+              "RelativeToolTip": "ServicoPedidos\\Repository\\PedidoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:01:56.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPedidoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Repository\\IPedidoRepository.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Repository\\IPedidoRepository.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Repository\\IPedidoRepository.cs",
+              "RelativeToolTip": "ServicoPedidos\\Repository\\IPedidoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:00:41.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\Models\\Pedido.cs",
+              "RelativeToolTip": "ServicoPedidos\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:56:22.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CriarPedidoRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Request\\CriarPedidoRequest.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\DTOs\\Request\\CriarPedidoRequest.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Request\\CriarPedidoRequest.cs",
+              "RelativeToolTip": "ServicoPedidos\\DTOs\\Request\\CriarPedidoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:51:47.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemPedidoRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Request\\ItemPedidoRequest.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\DTOs\\Request\\ItemPedidoRequest.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Request\\ItemPedidoRequest.cs",
+              "RelativeToolTip": "ServicoPedidos\\DTOs\\Request\\ItemPedidoRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:51:33.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemPedidoResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Response\\ItemPedidoResponse.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\DTOs\\Response\\ItemPedidoResponse.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Response\\ItemPedidoResponse.cs",
+              "RelativeToolTip": "ServicoPedidos\\DTOs\\Response\\ItemPedidoResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:51:26.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Response\\PedidoResponse.cs",
+              "RelativeDocumentMoniker": "ServicoPedidos\\DTOs\\Response\\PedidoResponse.cs",
+              "ToolTip": "C:\\Users\\Isaac de Medeiros\\Desktop\\workspace\\csharp\\Projetos\\ServicoPedidos\\ServicoPedidos\\DTOs\\Response\\PedidoResponse.cs",
+              "RelativeToolTip": "ServicoPedidos\\DTOs\\Response\\PedidoResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:51:10.292Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
